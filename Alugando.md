@@ -12,7 +12,7 @@ Como locador, preciso:
 ### Inquilino
 Como inquilino, preciso: 
  - Fazer meu cadastro no ALUGANDO, informando Nome,cidade,idade
- Informar 
+ - Informar 
 
 
 
