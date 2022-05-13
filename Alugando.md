@@ -2,7 +2,7 @@
 
 ### Locador
 Como locador, preciso:
- - fazer meu cadastro no ALUGANDO e anunciar meu imóvel
+ - Fazer meu cadastro no ALUGANDO e anunciar meu imóvel
  - Informar Cidade,CEP, bairro, rua
  - Limite de pessoas por imóvel 
  - Valor do imóvel 
